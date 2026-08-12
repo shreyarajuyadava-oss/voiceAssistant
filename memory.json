@@ -1,0 +1,21 @@
+{
+  "owner_name": "Vibha",
+  "greeting_count": 5,
+  "usage_count": {
+    "open_youtube": 1,
+    "ai_chat": 0,
+    "voice_chat": 9
+  },
+  "last_intent": "voice_ai_chat",
+  "last_user_text": "Hello.",
+  "last_reply": "Hello Vibha, it's great to chat with you. How can I assist you today?",
+  "mood_stats": {
+    "positive": 0,
+    "tired": 1,
+    "stressed": 0,
+    "neutral": 8
+  },
+  "daily_habits": {},
+  "last_seen": "2025-12-03T22:05:58.345233",
+  "last_greeting": "2025-12-03T22:05:27.462113"
+}

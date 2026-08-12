@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibha Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="info-panel">
+        <div class="info-box">
+            <h3>Time</h3>
+            <div id="timeValue">--:--:--</div>
+        </div>
+
+        <div class="info-box">
+            <h3>Date</h3>
+            <div id="dateValue">--</div>
+        </div>
+
+        <div class="info-box">
+            <h3>Language</h3>
+            <select id="langSelect">
+                <option value="en">English</option>
+                <option value="mr">Marathi</option>
+                <option value="hi">Hindi</option>
+                <option value="kn">Kannada</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="jarvis-core">
+        <img src="/static/ai_core.png" id="coreImage" class="core-image" />
+    </div>
+
+    <div class="input-area">
+        <input id="userInput" placeholder="Type your command..." />
+        <button id="sendBtn">SEND</button>
+    </div>
+
+    <div class="mic-controls">
+        <button id="listenBtn">Listen</button>
+        <button id="stopBtn">Stop</button>
+    </div>
+
+    <div id="statusText" class="status-text">Press Listen and speak...</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
